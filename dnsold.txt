@@ -1,0 +1,23 @@
+artonext.com
+Target: 185.125.27.25
+TTL : 5 min.
+Last update: Nov 1, 2024, 11:55:05 AM
+A
+Web address
+artonext.com
+Target: 2001:1600:0:aaaa::80:15
+TTL : 5 min.
+Last update: Nov 1, 2024, 11:55:06 AM
+AAAA
+Web address
+www.artonext.com
+Target: 185.125.27.25
+TTL : 5 min.
+Last update: Nov 1, 2024, 11:55:11 AM
+A
+Web address
+www.artonext.com
+Target: 2001:1600:0:aaaa::80:15
+TTL : 5 min.
+Last update: Nov 1, 2024, 11:55:11 AM
+AAAA
